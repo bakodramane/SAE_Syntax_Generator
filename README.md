@@ -105,4 +105,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+GNU General Public License, version 3 — see [LICENSE](LICENSE). Review generated scripts and model assumptions before production statistical use.
